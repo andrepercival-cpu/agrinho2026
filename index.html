@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Equilíbrio | Futuro Sustentável</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <i class="fas fa-seedling"></i>
+                Agro Equilíbrio
+            </div>
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#praticas">Práticas</a></li>
+                <li><a href="#tecnologias">Tecnologias</a></li>
+                <li><a href="#impacto">Impacto</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Agro Equilíbrio</h1>
+            <p>Produzir mais • Preservar melhor • Garantir o futuro</p>
+            <a href="#sobre" class="btn">Conhecer o Projeto</a>
+        </div>
+        
+        <div class="leaf" style="left: 10%; animation-delay: 0s;">🍃</div>
+        <div class="leaf" style="left: 25%; animation-delay: 4s;">🌿</div>
+        <div class="leaf" style="left: 70%; animation-delay: 8s;">🌱</div>
+    </section>
+
+    <section id="sobre">
+        <div class="container">
+            <h2>Sobre o Agro Equilíbrio</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="https://source.unsplash.com/random/800x600/?organic-farm" alt="Agricultura sustentável">
+                    <div class="card-content">
+                        <h3>🌾 Equilíbrio é o Caminho</h3>
+                        <p>Desenvolvemos soluções que permitem aumentar a produção de alimentos enquanto protegemos o meio ambiente para as próximas gerações.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://source.unsplash.com/random/800x600/?technology-agriculture" alt="Tecnologia no campo">
+                    <div class="card-content">
+                        <h3>🤖 Inovação + Natureza</h3>
+                        <p>Combinamos conhecimento tradicional com as tecnologias mais modernas: IA, sensores, drones e robótica.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="praticas" style="background: #f1f8e9;">
+        <div class="container">
+            <h2>Práticas Sustentáveis</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>♻️ Rotação e Consorciação</h3>
+                        <p>Recupera nutrientes do solo naturalmente.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>💧 Irrigação de Precisão</h3>
+                        <p>Economia de até 60% de água.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>🌳 Agrofloresta e Plantio Direto</h3>
+                        <p>Preserva biodiversidade e fixa carbono.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologias">
+        <div class="container">
+            <h2>Tecnologias no Campo</h2>
+            <div class="grid">
+                <div class="card tech-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Inteligência Artificial</h3>
+                    <p>Previsão de pragas e recomendação de plantio</p>
+                </div>
+                <div class="card tech-card">
+                    <i class="fas fa-drone"></i>
+                    <h3>Drones e Sensores</h3>
+                    <p>Monitoramento em tempo real da lavoura</p>
+                </div>
+                <div class="card tech-card">
+                    <i class="fas fa-robot"></i>
+                    <h3>Robótica Agrícola</h3>
+                    <p>Colheita e manejo automatizado</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="impacto" style="background: linear-gradient(135deg, #1e6b24, #4ade80); color: white;">
+        <div class="container">
+            <h2 style="color:white;">Impacto Real</h2>
+            <div class="grid" style="text-align:center;">
+                <div>
+                    <h1 style="font-size:3.5rem;">-65%</h1>
+                    <p>Uso de água</p>
+                </div>
+                <div>
+                    <h1 style="font-size:3.5rem;">+45%</h1>
+                    <p>Biodiversidade</p>
+                </div>
+                <div>
+                    <h1 style="font-size:3.5rem;">-70%</h1>
+                    <p>Emissões de CO₂</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quiz" style="background:#f8fafc;">
+        <div class="container">
+            <h2>Teste seus Conhecimentos</h2>
+            <div class="quiz-container">
+                <h3 id="enunciado" style="margin-bottom: 25px; font-size: 1.4rem;"></h3>
+                <div id="opcoes"></div>
+                <div id="resultado" style="margin-top: 25px; font-size: 1.3rem; min-height: 60px;"></div>
+                <button id="proxima" class="btn" style="display:none; width:100%; margin-top:20px;">Próxima Pergunta</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p style="font-size: 1.6rem; margin-bottom: 10px;">
+                <strong>Agro Equilíbrio</strong> — Futuro Sustentável
+            </p>
+            <p>Desenvolvido por estudantes de Educação Digital e Computação</p>
+            <p style="margin-top: 20px; opacity: 0.7;">
+                🌱 Produzir hoje, pensando no amanhã
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
